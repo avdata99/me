@@ -7,7 +7,7 @@
                         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
  <url>
   <loc>https://andresvazquez.com.ar/blog/</loc>
-  <lastmod>2026-10-12T17:26:00Z</lastmod>
+  <lastmod>2026-12-15T14:14:00Z</lastmod>
  </url>
  <url>
   <loc>https://andresvazquez.com.ar/blog/2012/</loc>
@@ -71,7 +71,7 @@
  </url>
  <url>
   <loc>https://andresvazquez.com.ar/blog/archive.html</loc>
-  <lastmod>2026-10-12T17:26:00Z</lastmod>
+  <lastmod>2026-12-15T14:14:00Z</lastmod>
  </url>
  <url>
   <loc>https://andresvazquez.com.ar/blog/blog/</loc>
@@ -319,7 +319,7 @@
  </url>
  <url>
   <loc>https://andresvazquez.com.ar/blog/categories/</loc>
-  <lastmod>2026-10-12T17:26:00Z</lastmod>
+  <lastmod>2026-12-15T15:45:00Z</lastmod>
  </url>
  <url>
   <loc>https://andresvazquez.com.ar/blog/categories/boletin-oficial/</loc>
@@ -384,6 +384,10 @@
  <url>
   <loc>https://andresvazquez.com.ar/blog/categories/funcionarios/</loc>
   <lastmod>2026-05-22T14:25:00Z</lastmod>
+ </url>
+ <url>
+  <loc>https://andresvazquez.com.ar/blog/categories/gasto-publico/</loc>
+  <lastmod>2026-12-15T15:45:00Z</lastmod>
  </url>
  <url>
   <loc>https://andresvazquez.com.ar/blog/categories/gobierno-abierto/</loc>
@@ -767,7 +771,7 @@
  </url>
  <url>
   <loc>https://andresvazquez.com.ar/blog/index-50.html</loc>
-  <lastmod>2026-10-12T17:26:00Z</lastmod>
+  <lastmod>2026-12-15T14:14:00Z</lastmod>
  </url>
  <url>
   <loc>https://andresvazquez.com.ar/blog/index-6.html</loc>
@@ -784,6 +788,10 @@
  <url>
   <loc>https://andresvazquez.com.ar/blog/index-9.html</loc>
   <lastmod>2026-10-11T22:49:00Z</lastmod>
+ </url>
+ <url>
+  <loc>https://andresvazquez.com.ar/blog/informes/multas-transito-cordoba/</loc>
+  <lastmod>2026-12-15T14:14:00Z</lastmod>
  </url>
  <url>
   <loc>https://andresvazquez.com.ar/blog/listings/</loc>
@@ -1132,6 +1140,10 @@
  <url>
   <loc>https://andresvazquez.com.ar/blog/posts/muestra-datos-dne-paso-2019/</loc>
   <lastmod>2026-05-22T14:25:00Z</lastmod>
+ </url>
+ <url>
+  <loc>https://andresvazquez.com.ar/blog/posts/multas-transito-cordoba/</loc>
+  <lastmod>2026-12-15T14:14:00Z</lastmod>
  </url>
  <url>
   <loc>https://andresvazquez.com.ar/blog/posts/municipedia/</loc>

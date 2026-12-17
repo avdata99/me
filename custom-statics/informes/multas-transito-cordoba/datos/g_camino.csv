@@ -1,0 +1,12 @@
+origen,destino,nominal,de_cada_100
+Programa 755,Gasto directo,24127052083.0,66.2
+Programa 755,Pase al 758,11206317000.0,30.7
+Pase al 758,Bienes de consumo,5854664045.0,16.1
+Pase al 758,Servicios de terceros,2308806434.0,6.3
+Pase al 758,Sin gastar en el año,3013335771.0,8.3
+Programa 755,Pase al 761,1120632000.0,3.1
+Pase al 761,Sin gastar en el año,1032917100.0,2.8
+Gasto directo,Bienes de capital,9047444801.0,24.8
+Gasto directo,Bienes de consumo,3029033800.0,8.3
+Gasto directo,Personal,545480814.0,1.5
+Gasto directo,Servicios de terceros,11504763453.0,31.6
